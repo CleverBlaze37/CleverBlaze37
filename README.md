@@ -1,16 +1,17 @@
-## Hi there 👋
+# Good morning, I'm CleverBlaze37 🍕
 
-<!--
-**CleverBlaze37/CleverBlaze37** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Hobbyist developer · Working on open source
 
-Here are some ideas to get you started:
+Probably reading docs. | Security engineer | Python & PyTorch | kernel hacking
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Languages:** Speaks Greek & Portuguese
+
+**When I'm not coding:** Into yoga. A firm believer in good documentation.
+
+**About me:** Hobbyist developer · Python & pandas.
+
+**Things I build with:** Python & Django, TypeScript & Next.js, R, Rust & Linux, Go & Docker
+
+**These days:** Exploring web performance; Building a Rust rewrite of something; Learning Zig and Ruby.
+
+**Interests:** Linux and CLI design
